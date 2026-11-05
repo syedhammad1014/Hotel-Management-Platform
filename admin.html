@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Admin Dashboard | Grand Horizon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-body">
+    <div class="admin-container">
+        <header class="admin-header">
+            <h2>Grand Horizon Hotel &mdash; Management Console</h2>
+            <a href="index.html" class="btn-book">Back to Website</a>
+        </header>
+
+        <div class="stats-row">
+            <div class="stat-card">
+                <h3>Total Bookings</h3>
+                <p id="total-bookings">18</p>
+            </div>
+            <div class="stat-card">
+                <h3>Occupancy Rate</h3>
+                <p>84%</p>
+            </div>
+            <div class="stat-card">
+                <h3>Monthly Revenue</h3>
+                <p>$38,450</p>
+            </div>
+        </div>
+
+        <section class="reservations-table">
+            <h3>Recent Guest Reservations</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Guest Name</th>
+                        <th>Room Type</th>
+                        <th>Check-In</th>
+                        <th>Total Cost</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="bookings-tbody">
+                    <tr>
+                        <td>Syed Hammad Ali</td>
+                        <td>Executive Skyline Penthouse</td>
+                        <td>2026-11-10</td>
+                        <td>$900</td>
+                        <td><span class="badge confirmed">Confirmed</span></td>
+                    </tr>
+                    <tr>
+                        <td>Elena Rostova</td>
+                        <td>Deluxe Oceanfront Suite</td>
+                        <td>2026-11-12</td>
+                        <td>$560</td>
+                        <td><span class="badge confirmed">Confirmed</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+</html>

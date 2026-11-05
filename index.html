@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Horizon | Luxury Hotel & Resort</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">GRAND <span>HORIZON</span></div>
+        <nav>
+            <a href="#rooms">Rooms</a>
+            <a href="#amenities">Amenities</a>
+            <a href="admin.html" class="btn-admin">Admin Portal</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Experience Unrivaled Luxury</h1>
+            <p>Immerse yourself in world-class hospitality, panoramic oceanfront views, and bespoke concierge service.</p>
+        </div>
+        
+        <div class="booking-widget">
+            <div class="input-box">
+                <label>Check In</label>
+                <input type="date" id="checkin">
+            </div>
+            <div class="input-box">
+                <label>Check Out</label>
+                <input type="date" id="checkout">
+            </div>
+            <div class="input-box">
+                <label>Guests</label>
+                <select id="guests">
+                    <option value="1">1 Adult</option>
+                    <option value="2" selected>2 Adults</option>
+                    <option value="4">Family (4)</option>
+                </select>
+            </div>
+            <button class="btn-primary" onclick="searchRooms()">Find Rooms</button>
+        </div>
+    </section>
+
+    <section id="rooms" class="section">
+        <h2>Curated Accommodations</h2>
+        <div class="rooms-grid">
+            <div class="room-card">
+                <div class="room-info">
+                    <h3>Deluxe Oceanfront Suite</h3>
+                    <p class="price">$280 <span>/ night</span></p>
+                    <p class="desc">King-size plush bedding, private balcony overlooking the coast, and marble jacuzzi.</p>
+                    <button class="btn-book" onclick="bookRoom('Deluxe Oceanfront Suite', 280)">Book Now</button>
+                </div>
+            </div>
+            <div class="room-card">
+                <div class="room-info">
+                    <h3>Executive Skyline Penthouse</h3>
+                    <p class="price">$450 <span>/ night</span></p>
+                    <p class="desc">Panoramic high-floor skyline views, private lounge access, and dedicated 24/7 butler.</p>
+                    <button class="btn-book" onclick="bookRoom('Executive Skyline Penthouse', 450)">Book Now</button>
+                </div>
+            </div>
+            <div class="room-card">
+                <div class="room-info">
+                    <h3>Royal Garden Villa</h3>
+                    <p class="price">$650 <span>/ night</span></p>
+                    <p class="desc">Private infinity pool, tropical garden terrace, and luxury outdoor dining veranda.</p>
+                    <button class="btn-book" onclick="bookRoom('Royal Garden Villa', 650)">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
