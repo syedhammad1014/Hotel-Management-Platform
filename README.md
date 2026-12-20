@@ -1,3 +1,5 @@
+![Project Poster](poster.jpg)
+
 # Hotel Management Platform
 
 A modern, responsive, and full-featured web platform for hotel room reservations, guest management, and real-time administrative analytics.
